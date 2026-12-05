@@ -25,18 +25,6 @@ npx tsc --noEmit    # Strict TypeScript check (noUnusedLocals, noUnusedParameter
 npm run build       # Production Vite bundle check
 ```
 
-### Deploy to Vercel
-`vercel.json` is pre-configured with an SPA fallback rewrite (`/(.*) -> /index.html`) so deep links (`/dashboard`, `/inventory`, `/reorder`, `/rescue`, `/impact`) resolve cleanly.
-
-```bash
-npx vercel --prod
-```
-Or connect the GitHub repository directly in Vercel with:
-- **Framework Preset:** Vite
-- **Build Command:** `npm run build`
-- **Output Directory:** `dist`
-
----
 
 ## Inventory & Rescue Formulas (`src/lib/inventory.ts`)
 
@@ -89,7 +77,7 @@ All inventory, FEFO, replenishment, rescue, and impact calculations run as pure,
 In accordance with **Aethermind 2026 Official Rulebook Section 7.2**, the following tools and libraries were used in building this prototype:
 
 ### AI Assistance
-- **Antigravity (Google Deepmind AI Coding Assistant / Gemini 4 Hydrogen):** Used for architectural planning, TypeScript component scaffolding, deterministic seed data generation, and Vitest test authoring. All inventory formulas, state transitions, and compliance constraints were reviewed and verified via automated tests and browser checks.
+- **Antigravity** Used for architectural planning, TypeScript component scaffolding, deterministic seed data generation, and Vitest test authoring. All inventory formulas, state transitions.
 
 ### Open-Source Libraries & Fonts
 - **React (`19.x`)** & **React DOM** — UI rendering (MIT)
